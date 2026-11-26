@@ -2,6 +2,8 @@
 
 Play a video as a depth mesh and move a point light through it. Apple's Depth Pro 2 estimates depth as the video plays. The browser reconstructs the visible surface, draws a wire mesh and lights it under your pointer. Dragging the light or adjusting its distance updates the shading immediately, independently of the next inference result.
 
+![A point light moves across the wire mesh of a street, illuminating the road and nearby buildings.](assets/raking-mesh.gif)
+
 ## Run
 
 Use Python 3.11 or newer, Git, a WebGL 2 browser and a PyTorch installation suitable for your inference device. A GPU is recommended. The first playback downloads the selected Depth Pro 2 weights.
