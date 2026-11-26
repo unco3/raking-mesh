@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raking Mesh</title>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{color-scheme:dark;background:#121417;color:#e4e6ea;font:16px system-ui;margin:0}main{max-width:1200px;margin:auto;padding:20px}h1{font-size:1.4rem;margin:0 0 16px}canvas{width:100%;aspect-ratio:16/9;display:block;background:black;touch-action:none;cursor:crosshair}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:16px;margin:16px 0}label{display:grid;gap:4px}input{width:100%;accent-color:#ffcb81}button{background:#25282c;color:inherit;border:1px solid #555;padding:6px;border-radius:0}output{font-variant-numeric:tabular-nums}small{color:#bbc1c8}
+form{display:flex;gap:8px;margin-bottom:12px}form input{min-width:0;flex:1;background:#202226;color:inherit;border:1px solid #555;padding:8px}button{cursor:pointer}</style><main><h1>Raking Mesh</h1>
+<form id="videoForm"><input id="videoUrl" type="url" aria-label="YouTube URL" placeholder="Paste a YouTube URL"><button>Play video</button></form>
+<canvas width="1280" height="720" aria-label="Interactive point-lit surface mesh"></canvas>
+<section><label>Light distance <output id="meters"></output><input aria-label="Light distance" id="distance" type="range" min="-1" max="2" step=".001" value=".65"></label>
+<label>Light strength <output id="power"></output><input aria-label="Light strength" id="strength" type="range" min="0" max="300" value="160"></label>
+<label>Shadow color<input type="color" id="shadow" value="#17191c"></label>
+<label id="colorControl">Lit video color<input type="checkbox" id="sourceColor"></label>
+<label>Light marker<input type="checkbox" id="marker" checked></label></section>
+<small>Drag to place the light. Use the arrow keys on the canvas for fine positioning.</small>
+<p id="status" role="status"></p></main><script type="module" src="main.js"></script></html>

@@ -1,0 +1,8 @@
+name = "Raking Mesh"
+emoji = "💡"
+description = "Interactive depth mesh with a draggable point light"
+tags = ["webgl", "depth"]
+start = "./start.sh"
+stop = "./stop.sh"
+port = 8137
+health = "/"
